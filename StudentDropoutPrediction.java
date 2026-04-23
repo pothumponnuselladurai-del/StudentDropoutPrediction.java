@@ -45,9 +45,9 @@ public class StudentDropoutPrediction {
         System.out.println("\nDropout Probability: " + probability);
 
         if (probability > 0.5) {
-            System.out.println("Prediction: Student is likely to DROPOUT ❌");
+            System.out.println("Prediction: Student is likely to DROPOUT");
         } else {
-            System.out.println("Prediction: Student will CONTINUE ✅");
+            System.out.println("Prediction: Student will CONTINUE");
         }
 
         sc.close();
